@@ -1,0 +1,1 @@
+This is a page to hold dynamic badges
