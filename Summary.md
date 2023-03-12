@@ -1,7 +1,7 @@
 # Summary
 |||
 |:---|:---|
-| Generated on: | 03/12/2023 - 15:23:45 |
+| Generated on: | 03/12/2023 - 15:33:02 |
 | Parser: | OpenCover |
 | Assemblies: | 1 |
 | Classes: | 7 |
@@ -15,7 +15,7 @@
 | Covered branches: | 52 |
 | Total branches: | 100 |
 | **Method coverage:** | [Feature is only available for sponsors](https://reportgenerator.io/pro) |
-| Tag: | BuildTest_4398149003 |
+| Tag: | BuildTest_4398183859 |
 
 |**Name**|**Covered**|**Uncovered**|**Coverable**|**Total**|**Line coverage**|**Covered**|**Total**|**Branch coverage**|
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
